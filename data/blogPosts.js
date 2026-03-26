@@ -33,8 +33,12 @@ Two years ago some friends and I wanted to start a book club, but we wanted it t
 
 We decided on a rotation of 3 themes, one for personal development/business, fiction/creative works, and philosophy/religion. This rotation has kept members with different interests engaged month after month, and the focus on discussion brings those members voices into conversations they might have otherwise missed.
 
-Keeping on the theme of this being a personal development club, we've been tracking quarterly goals and habits and (as I'm sure you'd expect from any accountability group) seeing some huge progress towards huge goals.`,
-    publishedAt: '2024-01-20T10:00:00Z',
+Keeping on the theme of this being a personal development club, we've been tracking quarterly goals and habits and (as I'm sure you'd expect from any accountability group) seeing some huge progress towards huge goals.
+
+Today I'm proud to announce that we have developed a simple, and very niche, web app for book clubs. With goal tracking, club-wide reading progress, a chat feed with the ability to mark messages as spoilers, meetings with a custom calendar feed, and extensive reporting for competitive and collaborative growth!
+
+We hope this can bring more discussion and value into existing group conversations. Check it out! cbc.jacobdayton.com`,
+    publishedAt: '2025-11-14T10:00:00Z',
     projectId: 1, // CBC
     tags: ['Community', 'Personal Development', 'Books'],
     image: null,
@@ -121,6 +125,45 @@ I was thinking of a good idea for a game and I thought it would be cool to have 
     publishedAt: '2024-01-05T13:00:00Z',
     projectId: 7, // Billiards Dungeon Crawler
     tags: ['Game Development', 'Roguelike', 'Billiards'],
+    image: null,
+    images: [],
+  },
+  {
+    id: 8,
+    title: 'CBC Milestones: Site Live + TestFlight Open',
+    slug: timestampToSlug('2026-03-26T10:00:00Z'), // '2026-03-26T10-00-00'
+    excerpt: 'We just hit a couple big milestones for CBC: the marketing site is live, and the iOS TestFlight beta is officially open.',
+    content: `# CBC Milestones: Site Live + TestFlight Open
+
+We just hit a couple big milestones for CBC.
+
+- The marketing site is now live: [consciousbook.club](https://consciousbook.club/)
+- The iOS TestFlight beta is officially open.
+
+CBC started as something simple for our group - a way to stay consistent with reading and actually follow through on the ideas.
+
+But we kept running into the same problem:
+
+> Most book clubs are great for discussion...
+> but nothing really changes.
+
+So we built something different.
+
+A way to create your own group where you can:
+
+- track goals
+- stay accountable
+- turn what you read into action
+
+The habit leaderboard has honestly been one of my favorite parts so far - it's made consistency weirdly competitive (in a good way).
+
+If you've ever wanted to build a group that actually helps you grow, we're opening things up now.
+
+You can check out the site and sign up for the beta here:
+[https://consciousbook.club/](https://consciousbook.club/)`,
+    publishedAt: '2026-03-26T10:00:00Z',
+    projectId: 1, // CBC
+    tags: ['Community', 'Product Update', 'Accountability'],
     image: null,
     images: [],
   },

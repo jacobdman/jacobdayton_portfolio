@@ -96,6 +96,60 @@ const GalleryImage = ({ imageUrl, alt, onClick, isBlogImage, blogPost }) => {
   );
 };
 
+const SeeMoreTile = ({ imageUrl, remainingCount, onClick }) => {
+  return (
+    <Box
+      onClick={onClick}
+      sx={{
+        position: 'relative',
+        width: '100%',
+        height: '100%',
+        cursor: 'pointer',
+        overflow: 'hidden',
+        borderRadius: 1,
+        transition: 'all 0.3s ease-in-out',
+        '&:hover': {
+          transform: 'scale(1.02)',
+          boxShadow: 6,
+        },
+      }}
+    >
+      <Box
+        component="img"
+        src={imageUrl}
+        alt="See more project images"
+        sx={{
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+          display: 'block',
+        }}
+      />
+      <Box
+        sx={{
+          position: 'absolute',
+          inset: 0,
+          bgcolor: 'rgba(0, 0, 0, 0.6)',
+          color: 'common.white',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          justifyContent: 'center',
+          textAlign: 'center',
+          p: 2,
+        }}
+      >
+        <Typography variant="h6" sx={{ fontWeight: 700 }}>
+          See more
+        </Typography>
+        <Typography variant="body2" sx={{ opacity: 0.9 }}>
+          +{remainingCount} more image{remainingCount === 1 ? '' : 's'}
+        </Typography>
+      </Box>
+    </Box>
+  );
+};
+
 export default function ProjectDetail() {
   const router = useRouter();
   const { slug } = router.query;
@@ -112,8 +166,17 @@ export default function ProjectDetail() {
   // Prepare gallery images array combining project images and blog images
   const galleryImages = [];
   
-  // Add project images
-  if (project?.images) {
+  // Add hero image first if it exists
+  if (project?.image) {
+    galleryImages.push({
+      imageUrl: getStorageUrl(project.image),
+      type: 'project',
+      project: project,
+    });
+  }
+  
+  // Add project gallery images
+  if (project?.images && project.images.length > 0) {
     project.images.forEach((image) => {
       galleryImages.push({
         imageUrl: getStorageUrl(image),
@@ -131,6 +194,14 @@ export default function ProjectDetail() {
       post: blogImage.post,
     });
   });
+
+  const galleryPreviewCount = 4;
+  const hasOverflowImages = galleryImages.length > galleryPreviewCount;
+  const previewImages = hasOverflowImages
+    ? galleryImages.slice(0, galleryPreviewCount - 1)
+    : galleryImages;
+  const seeMoreImage = hasOverflowImages ? galleryImages[galleryPreviewCount - 1] : null;
+  const remainingImageCount = hasOverflowImages ? galleryImages.length - (galleryPreviewCount - 1) : 0;
 
   if (!project) {
     return (
@@ -183,6 +254,19 @@ export default function ProjectDetail() {
                   ))}
                 </Stack>
                 <Stack direction="row" spacing={2} alignItems="center" flexWrap="wrap">
+                  {project.liveUrl && (
+                    <Button
+                      variant="contained"
+                      color="secondary"
+                      startIcon={<LaunchIcon />}
+                      component="a"
+                      href={project.liveUrl.startsWith('http') ? project.liveUrl : `https://${project.liveUrl}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Visit Live Site
+                    </Button>
+                  )}
                   {project.github && project.github !== '#' && (
                     <Button
                       variant="outlined"
@@ -193,19 +277,6 @@ export default function ProjectDetail() {
                       rel="noopener noreferrer"
                     >
                       View on GitHub
-                    </Button>
-                  )}
-                  {project.link && project.link !== '#' && (
-                    <Button
-                      variant="contained"
-                      color="secondary"
-                      startIcon={<LaunchIcon />}
-                      component="a"
-                      href={project.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Visit Project
                     </Button>
                   )}
                 </Stack>
@@ -223,34 +294,57 @@ export default function ProjectDetail() {
               <Typography variant="h5" component="h2" gutterBottom sx={{ fontWeight: 600, mb: 2 }}>
                 Project Gallery
               </Typography>
-              <Grid container spacing={2}>
-                {galleryImages.map((galleryImage, index) => {
+              <Box
+                sx={{
+                  display: 'flex',
+                  flexWrap: 'nowrap',
+                  overflowX: 'auto',
+                  gap: 2,
+                  pb: 1,
+                }}
+              >
+                {previewImages.map((galleryImage, index) => {
                   const isBlogImage = galleryImage.type === 'blog';
-                  
+
                   return (
-                    <Grid item xs={12} sm={6} md={4} key={`gallery-${index}`}>
-                      <Box
-                        sx={{
-                          aspectRatio: '4/3',
-                          width: '100%',
-                        }}
-                      >
-                        <GalleryImage
-                          imageUrl={galleryImage.imageUrl}
-                          alt={
-                            isBlogImage
-                              ? galleryImage.post.title
-                              : `${project.title} - Image ${index + 1}`
-                          }
-                          onClick={() => setFullscreenIndex(index)}
-                          isBlogImage={isBlogImage}
-                          blogPost={isBlogImage ? galleryImage.post : null}
-                        />
-                      </Box>
-                    </Grid>
+                    <Box
+                      key={`gallery-${index}`}
+                      sx={{
+                        aspectRatio: '4/3',
+                        width: { xs: '260px', sm: '280px', md: '300px' },
+                        flex: '0 0 auto',
+                      }}
+                    >
+                      <GalleryImage
+                        imageUrl={galleryImage.imageUrl}
+                        alt={
+                          isBlogImage
+                            ? galleryImage.post.title
+                            : `${project.title} - Image ${index + 1}`
+                        }
+                        onClick={() => setFullscreenIndex(index)}
+                        isBlogImage={isBlogImage}
+                        blogPost={isBlogImage ? galleryImage.post : null}
+                      />
+                    </Box>
                   );
                 })}
-              </Grid>
+                {hasOverflowImages && seeMoreImage && (
+                  <Box
+                    sx={{
+                      aspectRatio: '4/3',
+                      width: { xs: '260px', sm: '280px', md: '300px' },
+                      flex: '0 0 auto',
+                    }}
+                  >
+                    <SeeMoreTile
+                      imageUrl={seeMoreImage.imageUrl}
+                      remainingCount={remainingImageCount}
+                      onClick={() => setFullscreenIndex(galleryPreviewCount - 1)}
+                    />
+                  </Box>
+                )}
+              </Box>
             </Box>
           )}
 

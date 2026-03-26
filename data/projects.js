@@ -12,18 +12,37 @@ export const projects = [
     id: 1,
     title: 'CBC',
     slug: 'cbc',
-    description: 'A book club that\'s about more than books. Personal goal tracking, meeting calendars, reporting metrics, a chat feed, and much more!',
-    fullDescription: `CBC (Community Book Club) is a comprehensive platform designed to transform traditional book clubs into thriving communities focused on personal growth and accountability.
+    description: 'CBC is a simple app for small groups who want to grow together.',
+    fullDescription: `CBC is a simple app for small groups who want to grow together.
 
-The platform goes beyond simple book discussions by integrating personal goal tracking, meeting calendars, reporting metrics, and a real-time chat feed. Members can set quarterly goals, track habits, and celebrate progress together.
+It combines books, goals, and accountability into one shared experience - so ideas don't just stay ideas.
 
-The rotation of three themes—personal development/business, fiction/creative works, and philosophy/religion—keeps members with different interests engaged month after month. The focus on discussion brings diverse voices into conversations they might have otherwise missed, creating a unique space for learning and growth.`,
+Create your own group and use CBC to:
+
+track personal goals and habits
+stay consistent with your reading
+share progress and insights
+keep each other accountable
+
+Whether you're reading philosophy, working on discipline, or building something creative, CBC helps turn discussion into action.
+
+This isn't just a book club. It's a way to grow with people who care about getting better.`,
     image: 'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc.png?alt=media&token=c8c20a6a-b1de-4b0a-87f6-e9c84a46e441',
-    images: [],
-    tags: ['Web App', 'Community', 'Goal Tracking'],
-    link: '#',
+    images: [
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2FNavBar.png?alt=media&token=2207bb7b-860d-49ce-b6c7-0264a0ba10e5',
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2Fclub_books_in_flight.PNG?alt=media&token=56a4ea51-0d24-419f-ad52-4aee0453eed0',
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2Fclub_goals.PNG?alt=media&token=748bff9b-6b81-4478-9238-78363f46b365',
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2Fdashboard.png?alt=media&token=df1af08c-84cb-4cd6-9372-143a1f008f1c',
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2Fdashboard_upcoming_books.PNG?alt=media&token=9b5e555c-188f-4b9e-b298-4f4eb28e6755',
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2Fdesktop_personal_goals_reporting.png?alt=media&token=18a5d778-7e88-4b69-bca8-7a16d2860aa7',
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2Ffeed.png?alt=media&token=d1abea03-9ae1-4a66-b21a-5c9a75230660',
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2Fpersonal_goals.PNG?alt=media&token=024b114f-f0bd-41a3-9409-eb095a1dd2e3',
+      'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fcbc%2Fpersonal_goals_reporting.PNG?alt=media&token=f0000b07-c871-47c1-aed1-bb174442262e',
+    ],
+    tags: ['Web App', 'iOS App', 'Goal Tracking'],
     github: '#',
-    latestUpdate: '2024-01-20T10:00:00Z',
+    liveUrl: 'https://consciousbook.club',
+    latestUpdate: '2026-03-26T10:00:00Z',
   },
   {
     id: 2,
@@ -36,8 +55,8 @@ Designed to help people manage ADHD, anxiety, stress, and lethargy, Mentis offer
     image: 'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fmentis_hero.jpeg?alt=media&token=cc6d9504-e13b-4424-822e-99cc2536b560',
     images: [],
     tags: ['E-commerce', 'Health', 'Wellness'],
-    link: '#',
     github: '#',
+    liveUrl: 'https://takementis.com',
     latestUpdate: '2024-01-18T14:00:00Z',
   },
   {
@@ -53,7 +72,6 @@ Showboat aims to democratize the local music scene by removing barriers between 
     image: 'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fshowboat_hero.png?alt=media&token=a98b69d9-a09d-4de1-884e-63fe246ab44a',
     images: [],
     tags: ['Music', 'Marketplace', 'Booking Platform'],
-    link: '#',
     github: '#',
     latestUpdate: '2024-01-15T16:00:00Z',
   },
@@ -70,7 +88,6 @@ Unlike traditional bootcamps that rush through material, HTMElephant emphasizes 
     image: 'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2FHTMElephant.png?alt=media&token=40cda81a-6b96-4d44-a8a6-82b894fc9bd1',
     images: [],
     tags: ['Education', 'Bootcamp', 'Web Development'],
-    link: '#',
     github: '#',
     latestUpdate: '2024-01-12T11:00:00Z',
   },
@@ -85,7 +102,6 @@ From building APIs for startups like Emerge/Veille to working on enterprise solu
     image: null,
     images: [],
     tags: ['Contracting', 'API Development', 'Freelance'],
-    link: '#',
     github: '#',
     latestUpdate: '2024-01-10T09:00:00Z',
   },
@@ -100,7 +116,6 @@ From local gigs to recording sessions, each band has been a unique experience th
     image: 'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fmusic_hero.JPEG?alt=media&token=13d6ca0f-2caf-4794-a7e4-9ad59da2d965',
     images: [],
     tags: ['Music', 'Bands', 'Creative'],
-    link: '#',
     github: '#',
     latestUpdate: '2024-01-08T15:00:00Z',
   },
@@ -117,7 +132,6 @@ Each battle becomes a puzzle where players must use angles, spin, and strategy t
     image: 'https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fbilliards_hero.png?alt=media&token=fa2412ad-166c-47ca-89c9-5f1ff6770e0c',
     images: ['https://firebasestorage.googleapis.com/v0/b/jacobdayton-e716a.firebasestorage.app/o/projects%2Fbilliards_gif.gif?alt=media&token=1db6a6ff-863d-4ad7-8501-52b6b676cc45'],
     tags: ['Game Development', 'Roguelike', 'Billiards'],
-    link: '#',
     github: '#',
     latestUpdate: '2024-01-05T13:00:00Z',
   },

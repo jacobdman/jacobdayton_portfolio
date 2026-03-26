@@ -113,11 +113,11 @@ const ProjectCard = ({ project }) => {
                   <GitHubIcon fontSize="small" />
                 </IconButton>
               )}
-              {project.link && project.link !== '#' && (
+              {project.liveUrl && project.liveUrl !== '#' && (
                 <IconButton
                   size="small"
                   component="a"
-                  href={project.link}
+                  href={project.liveUrl.startsWith('http') ? project.liveUrl : `https://${project.liveUrl}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={(e) => e.stopPropagation()}

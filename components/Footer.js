@@ -9,11 +9,32 @@ import Typography from '@mui/material/Typography';
 const footerSections = [
   {
     title: 'Navigation',
-    links: ['Home', 'About', 'Portfolio', 'Blog'],
+    links: [
+      { label: 'Home', href: '/' },
+      { label: 'About', href: '/about' },
+      { label: 'Portfolio', href: '/projects' },
+      { label: 'Blog', href: '/blog' },
+    ],
   },
   {
     title: 'Connect',
-    links: ['GitHub', 'LinkedIn', 'Email', 'Resume'],
+    links: [
+      {
+        label: 'GitHub',
+        href: 'https://github.com/jacobdman',
+        external: true,
+      },
+      {
+        label: 'LinkedIn',
+        href: 'https://www.linkedin.com/in/jacobdayton/',
+        external: true,
+      },
+      {
+        label: 'Email',
+        href: 'mailto:jacobtdayton@gmail.com',
+      },
+      { label: 'Resume', href: '#' },
+    ],
   },
 ];
 
@@ -35,10 +56,12 @@ const Footer = () => (
               {title}
             </Typography>
             <Stack component="nav" spacing={1}>
-              {links.map((label) => (
+              {links.map(({ label, href, external }) => (
                 <Link
                   key={label}
-                  href="#"
+                  href={href}
+                  target={external ? '_blank' : undefined}
+                  rel={external ? 'noopener noreferrer' : undefined}
                   underline="hover"
                   color="inherit"
                   variant="body2"
