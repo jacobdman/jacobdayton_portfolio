@@ -302,6 +302,143 @@ Try it with your club: **[app.consciousbook.club](https://app.consciousbook.club
       'projects/cbc/app_store_images/4. swipe book vote.png',
     ],
   },
+  {
+    id: 10,
+    title: 'Start the Year Together: A 31-Day January Reset for Your Group',
+    slug: timestampToSlug('2026-12-18T10:00:00Z'), // '2026-12-18T10-00-00'
+    excerpt:
+      'New Year\'s resolutions are lonely and brittle. A short, shared January reset—same habits, daily check-ins, visible streaks—lets a book club or accountability group build momentum without the guilt spiral.',
+    content: `# Start the Year Together: A 31-Day January Reset for Your Group
+
+Every January, someone in your group will buy a planner, announce a "new era," and quietly disappear by February 7.
+
+Solo resolutions are fragile. They ask one person to generate all the discipline, all the accountability, and all the shame when life happens. Groups are different. When a few friends agree on something small for **31 days**, January stops being a personal guilt trip and starts being a season you share.
+
+I'm Jacob. I run a men's book club that cares about doing things, not just talking about them. This is the January reset we've used in spirit for years—now written so **any** club, men's group, or accountability chat can run it with a spreadsheet and a group thread.
+
+No apps required. (I'll mention one at the end if you want the easy mode.)
+
+## What a January reset actually is
+
+A **January reset** is not "transform your entire life." It's a bounded experiment:
+
+- **Pick a few simple daily habits** as a group (think 2–4, not fourteen).
+- **Start together on January 1.**
+- **Check in daily** through the month.
+- **Keep streaks visible** so effort is social, not invisible.
+- **Celebrate together** when January ends—win or learning.
+- **Agree upfront** that a missed day is data, not disqualification.
+
+You're building **shared rhythm**, not perfection. Thirty-one days is long enough to matter and short enough that people will say yes.
+
+## Choose habits the whole group can actually do
+
+The habits should be **simple, binary, and daily**. Can you honestly say "yes, I did it today"? Good.
+
+Examples that work well in book clubs and accountability groups:
+
+- **Read daily** (a few pages counts—seriously).
+- **Workout** (walk, lift, sport; define "counts" once so nobody lawyering each other).
+- **Journal** (a few lines about the day).
+- **No phone for the first hour** you're awake (brutal, clarifying, optional).
+
+Avoid habits that need perfect conditions ("meditate 45 minutes at sunrise"). You're not training monks. You're building a runway.
+
+**Group rule of thumb:** everyone picks from the **same menu** (or a small shared list), but each person chooses **which ones** they'll commit to. Some people take two habits; some take four. Consistency beats heroics.
+
+In a spreadsheet: one row per member, columns for each shared habit, one tab for the habit definitions so nobody argues mid-month.
+
+## Start on January 1 (and set expectations the week before)
+
+Send a short "we're doing this" message before New Year's:
+
+- What habits are on the menu.
+- How check-ins work (see below).
+- That **missing a day does not remove you from the challenge.**
+
+January 1 is **Day 1** for everyone, even if someone checks in at 11pm. Time zones exist; be kind.
+
+Optional but useful: a **kickoff note** in the chat—each person posts which habits they chose. Public commitment helps. It also prevents the awkward "I thought we were all doing journaling?" conversation on January 9.
+
+## Daily check-ins: keep them light
+
+The fastest way to kill a January reset is a check-in that feels like homework.
+
+Pick **one channel** (group chat, Slack, Discord, whatever you already use) and one format:
+
+- A single **daily thread** ("January Reset — Day 12"), or
+- Each person replies with **emoji + habit initials** when they're done, or
+- A **checkbox row** in the spreadsheet everyone updates once a day.
+
+Aim for **ten seconds**, not a journal entry. If someone wants to share more, great—that's culture, not requirement.
+
+**Host or rotate a "nudge"** once a day. Not a lecture. A ping: "Day 8. Who's still in?" That single message saves more streaks than any motivational speech.
+
+## Make streaks visible (this is the cheat code)
+
+Streaks work because humans are vain in the best possible way. We hate breaking a chain we can see.
+
+In a spreadsheet:
+
+- Auto-count consecutive days per habit per person, or
+- Post a **weekly leaderboard screenshot** on Sundays—gentle, not punitive.
+
+In chat:
+
+- Celebrate **first 7-day streaks** with too many emoji.
+- When someone breaks a streak, the culture says **"welcome back tomorrow"**—not "well, you failed."
+
+The point of visibility is **momentum**, not ranking who's best. If your group is competitive, channel it into encouragement. If someone wants to keep streaks private, give them a personal column only they edit. Inclusion beats spectacle.
+
+## How to handle missed days without everyone quitting
+
+Here is the real January trap: one missed day becomes an excuse to ghost the whole month.
+
+Agree on this sentence as law:
+
+> **A missed day resets the streak, not the person.**
+
+Write it in the doc header. Repeat it when someone goes quiet.
+
+Practical norms:
+
+- **No backfilling** yesterday unless your group explicitly wants that flex.
+- **No shame posts.** If someone checks in late, reply "good work" and move on.
+- **Re-entry is always allowed.** Day 17 is not too late to check in again.
+
+Optional bonus: a **"grace token"**—one optional pass per month per person for travel or sickness. Keep it scarce (one token) so it stays honest.
+
+You're teaching the skill you'll need all year: **return without drama.**
+
+## Close January like a real milestone
+
+On **January 31** (or your first February meetup), do a short **closing round**:
+
+- What habit stuck?
+- What surprised you?
+- What will you keep in February—if anything?
+
+This is not a performance review. Nobody owes the group a TED talk. Thirty seconds each is plenty.
+
+Then celebrate in a way that fits your people: breakfast, a walk, a chapter together, a dumb trophy emoji in the chat. Mark the end. Bounded challenges need an finish line.
+
+## If you want the tooling built in
+
+Everything above works with Google Sheets and a group chat. I've seen it work. I've also seen the spreadsheet die because one person forgot they were the only one updating the streak formulas.
+
+**[Conscious Book Club](https://consciousbook.club/)** runs a **January Reset Challenge** for groups that want this without maintaining the ritual by hand: pick shared habits (read daily, workout, journal, no-phone-first-hour, and similar), **start together on January 1**, check habits off day by day, see **streaks**, and follow a **31-day progress view** with your club. You can **join and choose your habits now** ahead of January so Day 1 isn't setup day.
+
+Open the app: **[app.consciousbook.club](https://app.consciousbook.club/)**.
+
+However you run it—spreadsheet or software—I hope your January feels less like a solo contract and more like a room full of people willing to show up again tomorrow.`,
+    publishedAt: '2026-12-18T10:00:00Z',
+    projectId: 1, // CBC
+    tags: ['Habits', 'Community', 'New Year', 'Accountability'],
+    image: null,
+    images: [
+      'projects/cbc/app_store_images/7. streak calendar.png',
+    ],
+  },
 ];
 
 // Helper function to get blog post by slug (handles timestamp-based slugs)
