@@ -37,7 +37,7 @@ Keeping on the theme of this being a personal development club, we've been track
 
 Today I'm proud to announce that we have developed a simple, and very niche, web app for book clubs. With goal tracking, club-wide reading progress, a chat feed with the ability to mark messages as spoilers, meetings with a custom calendar feed, and extensive reporting for competitive and collaborative growth!
 
-We hope this can bring more discussion and value into existing group conversations. Check it out! cbc.jacobdayton.com`,
+We hope this can bring more discussion and value into existing group conversations. Check it out! [consciousbook.club](https://consciousbook.club/) (or jump straight into the app at [app.consciousbook.club](https://app.consciousbook.club/)).`,
     publishedAt: '2025-11-14T10:00:00Z',
     projectId: 1, // CBC
     tags: ['Community', 'Personal Development', 'Books'],
@@ -166,6 +166,141 @@ You can check out the site and sign up for the beta here:
     tags: ['Community', 'Product Update', 'Accountability'],
     image: null,
     images: [],
+  },
+  {
+    id: 9,
+    title: 'How to Pick the Next Book Without Starting a Civil War',
+    slug: timestampToSlug('2026-12-10T10:00:00Z'), // '2026-12-10T10-00-00'
+    excerpt:
+      'Book clubs don\'t implode because people hate reading—they implode because choosing the next book turns into a hostage negotiation. A few rules that work with a spreadsheet and a group chat.',
+    content: `# How to Pick the Next Book Without Starting a Civil War
+
+I've watched book clubs die in the most embarrassing way possible: not from boredom, but from **book selection**.
+
+Someone suggests *Atomic Habits*. Someone else counters with Dostoevsky. A third person sends a PDF of a blog post. Two people mute the thread. By meeting three, you're a "wine group" that occasionally mentions chapters.
+
+I'm Jacob. I run a men's self-development book club (and ended up building software for it because I have poor impulse control). Book picking was the first thing we had to get right—and none of this requires an app. A shared spreadsheet and the chat you already use are plenty.
+
+Spoiler: the answer is not "debate until someone gives up."
+
+## The real problem: too many opinions, not enough commitment
+
+Most clubs treat every suggestion like it's equally "on the table."
+
+That's how you end up with forty books and zero decisions.
+
+What you want is two different things at once:
+
+1. A **wide suggestions pool** where ideas can show up without drama.
+2. A **committed backlog** the club has actually agreed is worth reading someday.
+
+Call them whatever you want—*Ideas* vs *Queue*, *Parking lot* vs *Shortlist*—the job is the same. One tab is "we could consider this." The other is "we said yes to this as a club."
+
+If you skip that split, you get the social failure mode where Dave thinks everyone is reading *The Count of Monte Cristo* because Dave really wants to read *The Count of Monte Cristo* and Dave is loud.
+
+## Rule #1: cap how many books are "active" (three is a good default)
+
+**Limit concurrent reads.** Not "books we mentioned once." Books you are **actually reading together right now**, with a meeting on the calendar.
+
+Three at a time is a sweet spot for a lot of clubs. Not twelve. Twelve is how you collect guilt and fake "finished!" checkmarks.
+
+You can do three parallel picks outright, or **one active book per lane** if you rotate themes. In my club we use **Classy / Creative / Curious**—business and self-development, fiction and art, philosophy and religion—so we always have three active reads without pretending everyone will crush every title.
+
+Why it works:
+
+- **Variety without chaos.** Fiction people aren't sentenced to a year of stoicism PDFs.
+- **Parallel momentum.** You're behind on one pick; you can still show up for another discussion.
+- **Honest expectations.** Not everyone finishes every book. A small active set keeps the club human.
+
+In a spreadsheet: one column or tab for **Active** (max three rows, hard rule). Everything else waits in the backlog until something graduates or gets dropped.
+
+## Discovery vs. backlog: stop treating suggestions like promises
+
+**Suggestions** are cheap. Anyone can add a title, a link, a half-remembered podcast recommendation. Great. That's discovery.
+
+The **backlog** is expensive. It means the group has done something like: *"Yeah, we'd actually read this."*
+
+Operational rule that saves friendships:
+
+- New title → **Suggestions** sheet (wide pool, no shame).
+- Title earns consensus → copy to **Backlog** (committed queue).
+- Title gets a meeting date → move to **Active** (and enforce your cap).
+
+Nobody is "assigned" a book because they typed it in chat at midnight. Promotion is a deliberate step.
+
+## Promotion needs real consensus (pick a bar and stick to it)
+
+How does a suggestion graduate to the backlog? **Write down a rule before anyone gets petty.**
+
+Good patterns:
+
+- **Minimum votes:** e.g. at least **3 members** must thumbs-up the title.
+- **Majority of active members:** e.g. **half of people who've participated recently** (picked a simple definition: attended a meeting, voted, or posted in the book thread in the last month).
+
+Whichever is **higher** is even better—small clubs avoid one superfan carrying a title, bigger clubs avoid silent majorities getting steamrolled.
+
+In the group chat: one message per candidate book, emoji reactions only, spreadsheet tracks counts. Boring? Yes. Boring is the point. Boring doesn't ruin holidays.
+
+**Strong votes** (I call them super-likes when I'm feeling meme-y) should be **separate** from normal yes votes—different column in the sheet, different emoji. Don't let ten casual "sure"s count the same as one person who will host, buy copies, and bake brownies.
+
+## Give everyone a small budget of "strong votes"
+
+Some books are fine.
+
+Some books are *"I will personally host if we pick this."*
+
+You want a way to signal intensity **without** letting the loudest person filibuster every pick.
+
+Give each member **a limited number of strong votes at a time**—often three is enough. Rules that keep it from becoming Lord of the Flies:
+
+- A strong vote means **"I really want this in the backlog"** (define whether it skips the normal vote bar or just counts extra—either can work if you're consistent).
+- When you're out of strong votes, you're out. Go lobby like a normal human.
+- Strong votes are scarce on purpose. Scarcity is the feature.
+
+Track them in the spreadsheet. Reset when a book moves to Active or gets cut. Drama drops sharply when "I care a lot" is a measurable thing, not volume.
+
+## Make voting async and fast (not a meeting-long trial)
+
+The worst book club agenda item is **45 minutes of unstructured "what should we read?"** while the host dies inside.
+
+Instead:
+
+- Voting happens **between meetings** in the chat or a form.
+- Each person gets a **short list** to react to (not the entire suggestions dump).
+- **Timebox it:** "Votes close Sunday." Then publish results and move on.
+
+You're aiming for **two-minute participation**, not a dissertation. If someone wants to pitch a book, great—one paragraph max, then it goes in the pool with everything else.
+
+Meetings are for **discussion and scheduling**, not reinventing democracy from scratch every month.
+
+## Periodically audit the backlog (stale picks are zombies)
+
+Backlogs rot. Interests change. Someone added a 900-page biography during a motivated January and it's been glaring at you ever since.
+
+**Once a quarter** (or whatever rhythm fits), run a **backlog check-in:**
+
+- Post the backlog list.
+- Everyone marks still-interested / no-longer-interested (anonymous is fine).
+- Titles that lost the room go back to suggestions—or off the sheet entirely.
+
+No guilt. No "we promised in 2019." You're not a museum of good intentions.
+
+## If you want a tool that packages this
+
+All of the above works with zero software. I've seen clubs run it on Google Sheets and venomous politeness alone.
+
+If you'd rather not maintain the ritual yourself, **[Conscious Book Club](https://consciousbook.club/)** is what we built for our group: separate discovery from a real backlog, consensus-style promotion, limited strong votes, quick async voting (including swipe-to-vote on your phone), and periodic backlog check-ins—plus goals and accountability if that's your thing.
+
+Origin story: [Starting CBC: A Book Club About More Than Books](/blog/2024-01-20T10-00-00).
+
+Try it with your club: **[app.consciousbook.club](https://app.consciousbook.club/)**.`,
+    publishedAt: '2026-12-10T10:00:00Z',
+    projectId: 1, // CBC
+    tags: ['Books', 'Community', 'Book Clubs'],
+    image: null,
+    images: [
+      'projects/cbc/app_store_images/4. swipe book vote.png',
+    ],
   },
 ];
 
