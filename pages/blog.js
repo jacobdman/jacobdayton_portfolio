@@ -8,6 +8,7 @@ import Grid from '@mui/material/Grid';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import Navbar from 'components/Navbar';
+import AiGeneratedNotice from 'components/Blog/AiGeneratedNotice';
 import { getAllBlogPosts } from '../data/blogPosts';
 import { projects } from '../data/projects';
 
@@ -78,6 +79,11 @@ const Blog = () => {
                         }}
                       >
                         <CardContent sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
+                          {post.aiGenerated && (
+                            <Box sx={{ mb: 1.5 }}>
+                              <AiGeneratedNotice variant="compact" />
+                            </Box>
+                          )}
                           <Typography variant="h5" component="h3" gutterBottom sx={{ fontWeight: 600 }}>
                             {post.title}
                           </Typography>
