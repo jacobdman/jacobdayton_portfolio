@@ -14,6 +14,7 @@ import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import Navbar from 'components/Navbar';
+import AiGeneratedNotice from 'components/Blog/AiGeneratedNotice';
 import ReactMarkdown from 'react-markdown';
 import { getBlogPostBySlug } from '../../data/blogPosts';
 import { projects } from '../../data/projects';
@@ -79,6 +80,8 @@ export default function BlogPost() {
           {/* Blog Post Content */}
           <Paper elevation={2} sx={{ p: { xs: 3, md: 5 } }}>
             <Stack spacing={3}>
+              {post.aiGenerated && <AiGeneratedNotice variant="prominent" />}
+
               {/* Header */}
               <Box>
                 <Typography variant="h3" component="h1" gutterBottom sx={{ fontWeight: 700 }}>
