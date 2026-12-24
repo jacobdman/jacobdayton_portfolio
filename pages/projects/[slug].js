@@ -18,6 +18,7 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LaunchIcon from '@mui/icons-material/Launch';
 import Navbar from 'components/Navbar';
+import AiGeneratedNotice from 'components/Blog/AiGeneratedNotice';
 import FullscreenImageViewer from 'components/FullscreenImageViewer';
 import { getProjectBySlug } from '../../data/projects';
 import { getBlogPostsByProjectId, getBlogImagesForProject } from '../../data/blogPosts';
@@ -383,6 +384,11 @@ export default function ProjectDetail() {
                         }}
                       >
                         <CardContent sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
+                          {post.aiGenerated && (
+                            <Box sx={{ mb: 1 }}>
+                              <AiGeneratedNotice variant="compact" />
+                            </Box>
+                          )}
                           <Typography variant="h6" component="h3" gutterBottom sx={{ fontWeight: 600 }}>
                             {post.title}
                           </Typography>
